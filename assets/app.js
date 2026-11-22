@@ -7,7 +7,7 @@ const BY=document.body.dataset.by;
 const ROOT=document.body.dataset.root||'../';
 const NY=document.body.dataset.visning==='ny';
 /* Ett filter kan dekke flere kategorier i dataene: Musikk = konsert + klassisk. */
-const CATS=[['musikk','Musikk',['konsert','klassisk']],['scene','Teater og scene'],['humor','Humor'],['foredrag','Foredrag og debatt'],['kunst','Utstilling og kunst'],['film','Film'],['familie','Barn og familie'],['ungdom','Ungdom'],['moteplass','Møteplass'],['tur','Tur og friluft'],['jul','Jul'],['marked','Marked'],['mat','Mat og drikke'],['sport','Sport'],['spill','Spill og gaming'],['kirke','Kirke'],['annet','Annet']];
+const CATS=[['musikk','Musikk',['konsert','klassisk']],['scene','Teater og scene'],['humor','Humor'],['foredrag','Foredrag og debatt'],['kunst','Utstilling og kunst'],['film','Film'],['familie','Barn og familie'],['ungdom','Ungdom'],['moteplass','Møteplass'],['tur','Tur og friluft'],['velvaere','Velvære'],['jul','Jul'],['marked','Marked'],['mat','Mat og drikke'],['sport','Sport'],['spill','Spill og gaming'],['kirke','Kirke'],['annet','Annet']];
 const CATMAP=Object.fromEntries(CATS.map(([k,,m])=>[k,m||[k]]));
 const WD=['M','T','O','T','F','L','S'];
 const TICKET={'få':'få billetter','utsolgt':'utsolgt','ved_døra':'billett ved døra','gratis':'gratis'};
@@ -141,7 +141,7 @@ function downloadIcs(id,slot){
 /* Ny visning: farge og ikon per kategori, datolapp og «Ikke gå glipp av». Styres av <body data-visning="ny">. */
 const CATKEY={};CATS.forEach(([k,,m])=>(m||[k]).forEach(c=>CATKEY[c]=k));
 const ORDER=['jul','kirke','mat','spill','ungdom','familie','sport','film','kunst','foredrag','tur','moteplass','marked','humor','scene','musikk','annet'];
-function catOf(e){const ks=(e.kategorier||[]).map(c=>CATKEY[c]||'annet');for(const k of ['musikk','scene','humor','foredrag','kunst','film','sport','mat','spill','tur','moteplass','marked','familie','ungdom','kirke','jul'])if(ks.includes(k))return k;return ks[0]||'annet'}
+function catOf(e){const ks=(e.kategorier||[]).map(c=>CATKEY[c]||'annet');for(const k of ['musikk','scene','humor','foredrag','kunst','film','sport','velvaere','mat','spill','tur','moteplass','marked','familie','ungdom','kirke','jul'])if(ks.includes(k))return k;return ks[0]||'annet'}
 const CATLABEL=Object.fromEntries(CATS.map(([k,l])=>[k,l]));
 const IC={
  musikk:'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
@@ -153,6 +153,7 @@ const IC={
  familie:'<circle cx="8" cy="6" r="2.5"/><circle cx="16.5" cy="9" r="2"/><path d="M4 21v-6a4 4 0 0 1 8 0v6M13.5 21v-4a3 3 0 0 1 6 0v4"/>',
  ungdom:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
  moteplass:'<path d="M4 5h11v8H8l-4 3z"/><path d="M15 9h5v8l-3-2h-6v-2"/>',
+ velvaere:'<path d="M8 4c-1 2 1 3 0 5M12 4c-1 2 1 3 0 5M16 4c-1 2 1 3 0 5"/><path d="M3 13h18M5 13v6h14v-6"/>',
  tur:'<path d="m3 20 6-11 4 7 2-3 6 7z"/><circle cx="17" cy="6" r="2"/>',
  jul:'<path d="m12 2 2.5 5 5.5.8-4 3.9.9 5.5L12 14.6 7.1 17.2l.9-5.5-4-3.9 5.5-.8z"/>',
  marked:'<path d="M3 9h18l-2-5H5zM5 9v11h14V9M9 20v-6h6v6"/>',
