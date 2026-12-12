@@ -199,5 +199,13 @@
  "Caledonien": {
   "lat": 58.14249,
   "lon": 7.99473
+ },
+ "Lillemarkens": {
+  "lat": 58.14562,
+  "lon": 7.99176
+ },
+ "The Royal Corner": {
+  "lat": 58.14688,
+  "lon": 8.00074
  }
 }
