@@ -211,5 +211,17 @@
  "Tinnheia Torv": {
   "lat": 58.14673,
   "lon": 7.95731
+ },
+ "Bystranda": {
+  "lat": 58.14599,
+  "lon": 8.0072
+ },
+ "Gimlehallen": {
+  "lat": 58.16017,
+  "lon": 8.00731
+ },
+ "Victoria Pub": {
+  "lat": 58.14523,
+  "lon": 7.99302
  }
 }
