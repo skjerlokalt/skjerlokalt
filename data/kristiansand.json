@@ -134,26 +134,6 @@
       "tittel": "Snøfnugg – vinterland i Kunstsilo"
     },
     {
-      "aldersgruppe": "familie",
-      "beskrivelse": "Juletrær fra ulike tider. Åpent mandag, onsdag og fredag 8.30–15, tirsdag og torsdag 8.30–21, lørdag og søndag 12–18.",
-      "dato": "2026-11-28",
-      "gratis": true,
-      "id": "vam-juletre-2026",
-      "kategorier": [
-        "jul",
-        "familie"
-      ],
-      "kilde_navn": "Vest-Agder-museet",
-      "kilde_url": "https://www.vestagdermuseet.no/historisk-juletreutstilling-kristiansand-2026/?t=1795870800",
-      "pris": "Gratis",
-      "sist_sjekket": "2026-12-17",
-      "slutt_dato": "2026-12-20",
-      "status": "bekreftet",
-      "sted": "Rådhuskvartalet, Torvet",
-      "tider": [],
-      "tittel": "Historisk juletreutstilling"
-    },
-    {
       "aldersgruppe": null,
       "beskrivelse": "Boder med gaver og lokal mat, lekeplass og curlingbane.",
       "dato": "2026-11-28",
@@ -165,9 +145,9 @@
         "familie"
       ],
       "kilde_navn": "Kvadraturen",
-      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/kristiansand-julemarked/",
+      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/besoek-julemarkedet-paa-torvet/",
       "pris": null,
-      "sist_sjekket": "2026-12-15",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": "2026-12-22",
       "status": "bekreftet",
       "sted": "Torvet",
@@ -218,6 +198,26 @@
       "tittel": "Klara og Gautes julestjernekonsert"
     },
     {
+      "aldersgruppe": "familie",
+      "beskrivelse": "Juletrær fra ulike tider. Åpent mandag, onsdag og fredag 8.30–15, tirsdag og torsdag 8.30–21, lørdag og søndag 12–18.",
+      "dato": "2026-11-28",
+      "gratis": true,
+      "id": "vam-juletre-2026",
+      "kategorier": [
+        "jul",
+        "familie"
+      ],
+      "kilde_navn": "Vest-Agder-museet",
+      "kilde_url": "https://www.vestagdermuseet.no/historisk-juletreutstilling-kristiansand-2026/?t=1795870800",
+      "pris": "Gratis",
+      "sist_sjekket": "2026-12-19",
+      "slutt_dato": "2026-12-20",
+      "status": "bekreftet",
+      "sted": "Rådhuskvartalet, Torvet",
+      "tider": [],
+      "tittel": "Historisk juletreutstilling"
+    },
+    {
       "aldersgruppe": null,
       "beskrivelse": "Torkel Ljøkjel spiller juletoner på saksofon hver dag til og med 23. desember. Søndag 20. desember spiller han kl. 15.15 i stedet.",
       "dato": "2026-12-08",
@@ -244,26 +244,6 @@
     },
     {
       "aldersgruppe": null,
-      "beskrivelse": null,
-      "dato": "2026-12-18",
-      "gratis": null,
-      "id": "visit-birkedal-radhuscafeen-2026-12-18",
-      "kategorier": [
-        "konsert",
-        "jul"
-      ],
-      "kilde_navn": "Visit Sørlandet",
-      "kilde_url": "https://en.visitsorlandet.com/destinations/kristiansand/",
-      "pris": null,
-      "sist_sjekket": "2026-12-17",
-      "slutt_dato": null,
-      "status": "må_sjekkes",
-      "sted": "Rådhuscafeen",
-      "tider": [],
-      "tittel": "Julekonsert med Kristoffer Birkedal"
-    },
-    {
-      "aldersgruppe": null,
       "beskrivelse": "Livemusikk på puben fredag og lørdag.",
       "dato": "2026-12-18",
       "gratis": null,
@@ -280,477 +260,6 @@
       "sted": "Victoria Pub",
       "tider": [],
       "tittel": "Tor Elgvin"
-    },
-    {
-      "aldersgruppe": "senior",
-      "beskrivelse": "Allsang av kjente sanger med vaffelpause.",
-      "dato": "2026-12-18",
-      "gratis": false,
-      "id": "aktivsenior-allsang-med-vaffelpause-2026-12-18",
-      "kategorier": [
-        "moteplass",
-        "jul"
-      ],
-      "kilde_navn": "Aktiv senior (Kristiansand kommune)",
-      "kilde_url": "https://www.kristiansand.kommune.no/contentassets/e50a2abebdf1412589adf0055f5dc0ad/kristiansand-kommune---aktiv-senior-host2026-programhefte_endelig.pdf",
-      "pris": "70 kr",
-      "sist_sjekket": "2026-12-01",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "Berges Hus",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "11:00"
-        }
-      ],
-      "tittel": "Allsang med vaffelpause"
-    },
-    {
-      "aldersgruppe": "baby",
-      "beskrivelse": "Fredagstilbud for de minste og deres voksne, mellom kl. 11 og 13.",
-      "dato": "2026-12-18",
-      "gratis": null,
-      "id": "visit-kunstsilo-baby-2026-12-18",
-      "kategorier": [
-        "kunst",
-        "familie"
-      ],
-      "kilde_navn": "Visit Sørlandet",
-      "kilde_url": "https://www.visitsorlandet.com/weekend-i-kristiansand/",
-      "pris": null,
-      "sist_sjekket": "2026-12-17",
-      "slutt_dato": null,
-      "status": "må_sjekkes",
-      "sted": "Kunstsilo",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "11:00"
-        }
-      ],
-      "tittel": "Kunstsilo Baby"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Kort julekonsert med Jasmine Deliler og E. Lutker på Julebyens scene ved julemarkedet.",
-      "dato": "2026-12-18",
-      "gratis": null,
-      "id": "jb-mini-deliler-lutker-2026-12-18",
-      "kategorier": [
-        "konsert",
-        "jul"
-      ],
-      "kilde_navn": "Kvadraturen – Julebyen",
-      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/",
-      "pris": null,
-      "sist_sjekket": "2026-12-16",
-      "slutt_dato": null,
-      "status": "må_sjekkes",
-      "sted": "Torvet, Julebyens scene",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "15:00"
-        }
-      ],
-      "tittel": "Mini-julekonsert med Jasmine Deliler og E. Lutker"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Felles løpetur på 5–8 km (kortere ruter mulig) fra Håndverkeren, etterfulgt av sosialt samvær i puben. Gratis medlemskap.",
-      "dato": "2026-12-18",
-      "gratis": true,
-      "id": "handverkeren-mikkeller-running-club-2026-12-18",
-      "kategorier": [
-        "moteplass"
-      ],
-      "kilde_navn": "Håndverkeren (Untappd)",
-      "kilde_url": "https://untappd.com/v/handverkeren/570093/event/868599",
-      "pris": "Gratis",
-      "sist_sjekket": "2026-12-17",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "Håndverkeren",
-      "tider": [
-        {
-          "billett": "gratis",
-          "kl": "16:00"
-        }
-      ],
-      "tittel": "Mikkeller Running Club: Afterwork Social Run"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Tom Møller og driverne viser bilder og video om stedets historie, og publikum kan dele minner. Gratis kaffe; DJ fra 20.",
-      "dato": "2026-12-18",
-      "gratis": true,
-      "id": "vaktbua-historien-til-vaktbua-2026-12-18",
-      "kategorier": [
-        "foredrag"
-      ],
-      "kilde_navn": "Vaktbua",
-      "kilde_url": "https://www.vaktbua.no/events/prosjektet-historien-til-vaktbua",
-      "pris": "Gratis",
-      "sist_sjekket": "2026-12-16",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "Vaktbua",
-      "tider": [
-        {
-          "billett": "gratis",
-          "kl": "17:00"
-        }
-      ],
-      "tittel": "Prosjektet «Historien til Vaktbua» – Vaktbua Dialog"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Øv på norsk med frivillige og andre som lærer språket. Kaffe, te og kjeks.",
-      "dato": "2026-12-18",
-      "gratis": true,
-      "id": "krsbib-sprakkafe-3-2026-12-18",
-      "kategorier": [
-        "moteplass"
-      ],
-      "kilde_navn": "Kristiansand folkebibliotek",
-      "kilde_url": "https://krsbib.no/arrangementer/sprak/sprakkafe-3",
-      "pris": "Gratis",
-      "sist_sjekket": "2026-12-18",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "Tangvall bibliotek",
-      "tider": [
-        {
-          "billett": "gratis",
-          "kl": "17:00"
-        }
-      ],
-      "tittel": "Språkkafé"
-    },
-    {
-      "aldersgruppe": "familie",
-      "beskrivelse": "3D-lysforestilling projisert på fasaden til Domkirken.",
-      "dato": "2026-12-18",
-      "gratis": null,
-      "id": "jb-lille-hjelper-2026-12-18",
-      "kategorier": [
-        "jul",
-        "familie"
-      ],
-      "kilde_navn": "Kvadraturen – Julebyen",
-      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/",
-      "pris": null,
-      "sist_sjekket": "2026-12-16",
-      "slutt_dato": null,
-      "status": "må_sjekkes",
-      "sted": "Domkirken, fasaden mot Torvet",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "17:30"
-        },
-        {
-          "billett": null,
-          "kl": "18:30"
-        }
-      ],
-      "tittel": "Lille Hjelper og den store juleoppgaven"
-    },
-    {
-      "aldersgruppe": "familie",
-      "beskrivelse": null,
-      "dato": "2026-12-18",
-      "gratis": null,
-      "id": "kilden-42814-2026-12-18",
-      "kategorier": [
-        "scene",
-        "familie",
-        "jul"
-      ],
-      "kilde_navn": "Kilden",
-      "kilde_url": "https://kilden.com/en/program/42814-reisen-til-julestjernen/",
-      "pris": null,
-      "sist_sjekket": "2026-12-18",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "Kilden · Teater- og operasalen",
-      "tider": [
-        {
-          "billett": "utsolgt",
-          "kl": "17:30"
-        }
-      ],
-      "tittel": "Reisen til Julestjernen"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "DJ Ørnevik markerer Keith Richards' 83-årsdag med Rolling Stones-klassikere, soloplater og samtidig musikk, alt på vinyl.",
-      "dato": "2026-12-18",
-      "gratis": true,
-      "id": "vaktbua-dj-ornevik-keith-richards-2026-12-18",
-      "kategorier": [
-        "konsert"
-      ],
-      "kilde_navn": "Vaktbua",
-      "kilde_url": "https://www.vaktbua.no/events/dj-ornevik-feirer-keith-richards",
-      "pris": "Gratis inngang",
-      "sist_sjekket": "2026-12-16",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "Vaktbua",
-      "tider": [
-        {
-          "billett": "gratis",
-          "kl": "19:00"
-        }
-      ],
-      "tittel": "DJ Ørnevik feirer Keith Richards"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": null,
-      "dato": "2026-12-18",
-      "gratis": null,
-      "id": "sh-fredagsquiz-olearys-2026-12-18",
-      "kategorier": [
-        "spill"
-      ],
-      "kilde_navn": "Stay Happening",
-      "kilde_url": "https://stayhappening.com/e/fredagsquiz-med-eirik-gran-olearys-s%C3%B8gne-E2IT04XBMRJ",
-      "pris": null,
-      "sist_sjekket": "2026-12-17",
-      "slutt_dato": null,
-      "status": "må_sjekkes",
-      "sted": "O’Learys Søgne",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "19:00"
-        }
-      ],
-      "tittel": "Fredagsquiz med Eirik Gran"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Julesanger og egne låter i den nye restauranten på Tinnheia Torv. Middag kan bestilles før konserten.",
-      "dato": "2026-12-18",
-      "gratis": false,
-      "id": "tinnheia-faber-sordal-2026-12-18",
-      "kategorier": [
-        "konsert",
-        "jul"
-      ],
-      "kilde_navn": "Åslands artige påfunn (Hoopla)",
-      "kilde_url": "https://aslands-artige-pafunn.hoopla.no/event/julekonsert-erik-faber-stein-roger-sordal",
-      "pris": "300 kr",
-      "sist_sjekket": "2026-12-16",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "Tinnheia Torv · Restaurant",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "19:00"
-        }
-      ],
-      "tittel": "Julekonsert med Erik Faber og Stein Roger Sordal"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Konsert i salongen på Haubitz Hall.",
-      "dato": "2026-12-18",
-      "gratis": false,
-      "id": "ki-xztpzo-2026-12-18",
-      "kategorier": [
-        "konsert"
-      ],
-      "kilde_navn": "Haubitz Hall (Checkin)",
-      "kilde_url": "https://event.checkin.no/235186",
-      "pris": "350 kr",
-      "sist_sjekket": "2026-12-18",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "Haubitz Hall",
-      "tider": [
-        {
-          "billett": "ledig",
-          "kl": "19:00"
-        }
-      ],
-      "tittel": "Spirit in the Dark – Haubitz Hall Salongen"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Folk/indie-konsert på Vaktbua.",
-      "dato": "2026-12-18",
-      "gratis": null,
-      "id": "ki-gqhlyu-2026-12-18",
-      "kategorier": [
-        "konsert"
-      ],
-      "kilde_navn": "Kultur i kveld",
-      "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/torfinn-mckenzie-folk-indie-vaktbua/GQHlYU",
-      "pris": null,
-      "sist_sjekket": "2026-12-18",
-      "slutt_dato": null,
-      "status": "må_sjekkes",
-      "sted": "Vaktbua",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "19:00"
-        }
-      ],
-      "tittel": "Torfinn McKenzie"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Humoristisk juleforestilling på Teateret.",
-      "dato": "2026-12-18",
-      "gratis": false,
-      "id": "ki-9kdpaf-2026-12-18",
-      "kategorier": [
-        "humor",
-        "jul"
-      ],
-      "kilde_navn": "Kultur i kveld",
-      "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/joess-det-er-jul/9KdPaF",
-      "pris": "213–395 kr",
-      "sist_sjekket": "2026-12-18",
-      "slutt_dato": null,
-      "status": "må_sjekkes",
-      "sted": "Teateret",
-      "tider": [
-        {
-          "billett": "utsolgt",
-          "kl": "20:00"
-        }
-      ],
-      "tittel": "Jøss, det er jul!"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Bandet spiller låtene til Joachim «Jokke» Nielsen. Dørene åpner kl. 20; konsertstart oppgis til kl. 22. 18 år.",
-      "dato": "2026-12-18",
-      "gratis": false,
-      "id": "sk-42959186-2026-12-18",
-      "kategorier": [
-        "konsert"
-      ],
-      "kilde_navn": "Kvadraturen",
-      "kilde_url": "https://kvadraturen.no/kalender-hva-skjer-i-kristiansand/hendelse/?id=1487816",
-      "pris": "445 kr",
-      "sist_sjekket": "2026-12-18",
-      "slutt_dato": null,
-      "status": "avlyst",
-      "sted": "Kick Scene",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "20:00"
-        }
-      ],
-      "tittel": "Valentourettes speller Jokke"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Humorshow med Stian Nedrejord.",
-      "dato": "2026-12-18",
-      "gratis": false,
-      "id": "ki-lzg5ig-2026-12-18",
-      "kategorier": [
-        "humor"
-      ],
-      "kilde_navn": "Kultur i kveld",
-      "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/e-du-solten-med-stian-nedrejord/lzg5iG",
-      "pris": "205–1 055 kr",
-      "sist_sjekket": "2026-12-18",
-      "slutt_dato": null,
-      "status": "må_sjekkes",
-      "sted": "Teateret",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "20:00"
-        }
-      ],
-      "tittel": "«E' du solten» – med Stian Nedrejord"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Konsert på Hos Naboen.",
-      "dato": "2026-12-18",
-      "gratis": null,
-      "id": "jb-niklas-dimitris-2026-12-18",
-      "kategorier": [
-        "konsert"
-      ],
-      "kilde_navn": "Kvadraturen – Julebyen",
-      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/",
-      "pris": null,
-      "sist_sjekket": "2026-12-16",
-      "slutt_dato": null,
-      "status": "må_sjekkes",
-      "sted": "Hos Naboen",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "20:30"
-        }
-      ],
-      "tittel": "Niklas Dimitris & His Favourites"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Juleshow med magi, sketsjer, vitser og gjester. Julebyen-listen oppgir kl. 20, Kultur i kveld kl. 21.",
-      "dato": "2026-12-18",
-      "gratis": false,
-      "id": "ki-8hlk6r-2026-12-18",
-      "kategorier": [
-        "humor",
-        "jul"
-      ],
-      "kilde_navn": "KRS Live",
-      "kilde_url": "https://www.krslive.no/arrangement/et-juleshow",
-      "pris": "Gratis–550 kr",
-      "sist_sjekket": "2026-12-18",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "KRS Live",
-      "tider": [
-        {
-          "billett": null,
-          "kl": "21:00"
-        }
-      ],
-      "tittel": "Et juleshow med Jonis Josef og Stenar «Fenomenet» Hallert"
-    },
-    {
-      "aldersgruppe": null,
-      "beskrivelse": "Stemningsfull julekonsert med Line Marie Ringdal Hjelseth og Bjøro Hildebrandt. Kollekt til Kirkens Ungdomsprosjekt.",
-      "dato": "2026-12-18",
-      "gratis": true,
-      "id": "domkirken-julenatt-2026-12-18",
-      "kategorier": [
-        "kirke",
-        "konsert",
-        "jul"
-      ],
-      "kilde_navn": "Kristiansand domkirke",
-      "kilde_url": "https://www.kristiansanddomkirke.no/Artikler/Artikkeldetaljer/ArticleId/80/Dette-skjer-i-uke-51-52-og-53-i-Kristiansand-domkirke",
-      "pris": "Gratis (kollekt)",
-      "sist_sjekket": "2026-12-15",
-      "slutt_dato": null,
-      "status": "bekreftet",
-      "sted": "Domkirken",
-      "tider": [
-        {
-          "billett": "gratis",
-          "kl": "21:00"
-        }
-      ],
-      "tittel": "Julenatt i Domkirken"
     },
     {
       "aldersgruppe": "familie",
@@ -815,7 +324,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/15905-kakemann-dukkemann/",
       "pris": "50 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Multisalen",
@@ -825,7 +334,7 @@
           "kl": "11:00"
         },
         {
-          "billett": "få",
+          "billett": "utsolgt",
           "kl": "12:00"
         },
         {
@@ -996,7 +505,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/42814-reisen-til-julestjernen/",
       "pris": null,
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Teater- og operasalen",
@@ -1049,7 +558,7 @@
       "kilde_navn": "Vaktbua (Tikkio)",
       "kilde_url": "https://tikkio.com/events/67390-thin-duc-og-ylve-thon-vaktbua-klubb",
       "pris": "80 kr (100 kr i døra), 20 år",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Vaktbua",
@@ -1071,12 +580,12 @@
         "jul",
         "familie"
       ],
-      "kilde_navn": "Kvadraturen – Julebyen",
-      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/",
+      "kilde_navn": "Kvadraturforeningen – Julebyen",
+      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/se-aarets-lysshow-paa-domkirken/",
       "pris": null,
-      "sist_sjekket": "2026-12-16",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
-      "status": "må_sjekkes",
+      "status": "bekreftet",
       "sted": "Domkirken, fasaden mot Torvet",
       "tider": [
         {
@@ -1103,7 +612,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/48048-ylvis-calle/",
       "pris": "685 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Konsertsalen",
@@ -1113,7 +622,7 @@
           "kl": "18:30"
         },
         {
-          "billett": "utsolgt",
+          "billett": "få",
           "kl": "21:15"
         }
       ],
@@ -1182,7 +691,7 @@
       "kilde_navn": "Kultur i kveld",
       "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/joess-det-er-jul/xzRdVo",
       "pris": "213–395 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "må_sjekkes",
       "sted": "Teateret",
@@ -1206,7 +715,7 @@
       "kilde_navn": "Kultur i kveld",
       "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/e-du-solten-med-stian-nedrejord/yvK9r3",
       "pris": "205–1 055 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "må_sjekkes",
       "sted": "Teateret",
@@ -1381,7 +890,7 @@
       "kilde_navn": "Kultur i kveld",
       "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/noetteknekkeren/pAchkl",
       "pris": "310–610 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "må_sjekkes",
       "sted": "Teateret",
@@ -1428,12 +937,12 @@
         "jul",
         "familie"
       ],
-      "kilde_navn": "Kvadraturen – Julebyen",
-      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/",
+      "kilde_navn": "Kvadraturforeningen – Julebyen",
+      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/se-aarets-lysshow-paa-domkirken/",
       "pris": null,
-      "sist_sjekket": "2026-12-16",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
-      "status": "må_sjekkes",
+      "status": "bekreftet",
       "sted": "Domkirken, fasaden mot Torvet",
       "tider": [
         {
@@ -1460,7 +969,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/program/37095-falle-til-ro-ein-julekonsert/",
       "pris": "660 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Konsertsalen",
@@ -1513,7 +1022,7 @@
       "kilde_navn": "Skjer i kirken",
       "kilde_url": "https://skjerikirken.no/arrangement/ungdomskoret-nade-julekonsert-132b9e86ac45",
       "pris": "Gratis",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Greipstad kirke",
@@ -1538,7 +1047,7 @@
       "kilde_navn": "Kultur i kveld",
       "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/soulful-foerjul-paa-teateret-20-desember/lcyeqi",
       "pris": "217–405 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "må_sjekkes",
       "sted": "Teateret",
@@ -1609,12 +1118,12 @@
         "jul",
         "familie"
       ],
-      "kilde_navn": "Kvadraturen – Julebyen",
-      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/",
+      "kilde_navn": "Kvadraturforeningen – Julebyen",
+      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/se-aarets-lysshow-paa-domkirken/",
       "pris": null,
-      "sist_sjekket": "2026-12-16",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
-      "status": "må_sjekkes",
+      "status": "bekreftet",
       "sted": "Domkirken, fasaden mot Torvet",
       "tider": [
         {
@@ -1642,7 +1151,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/42814-reisen-til-julestjernen/",
       "pris": null,
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Teater- og operasalen",
@@ -1693,7 +1202,7 @@
       "kilde_navn": "Norges Badstulaug (places.nu)",
       "kilde_url": "https://places.nu/en/event/aufguss-med-lorna-kristiansand-feriesenter-2589/?community=norges-badstulaug",
       "pris": null,
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "må_sjekkes",
       "sted": "Smeigedag Sauna Dvergsnes",
@@ -1718,7 +1227,7 @@
       "kilde_navn": "Kultur i kveld",
       "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/soulful-foerjul-paa-teateret-21-desember/ymTpgr",
       "pris": "217–405 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "må_sjekkes",
       "sted": "Teateret",
@@ -1765,12 +1274,12 @@
         "jul",
         "familie"
       ],
-      "kilde_navn": "Kvadraturen – Julebyen",
-      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/",
+      "kilde_navn": "Kvadraturforeningen – Julebyen",
+      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/se-aarets-lysshow-paa-domkirken/",
       "pris": null,
-      "sist_sjekket": "2026-12-16",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
-      "status": "må_sjekkes",
+      "status": "bekreftet",
       "sted": "Domkirken, fasaden mot Torvet",
       "tider": [
         {
@@ -1798,7 +1307,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/42814-reisen-til-julestjernen/",
       "pris": null,
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Teater- og operasalen",
@@ -1824,7 +1333,7 @@
       "kilde_navn": "Kristiansand domkirke",
       "kilde_url": "https://www.kristiansanddomkirke.no/Artikler/Artikkeldetaljer/ArticleId/92/Sfaeresong-Stralende-jul",
       "pris": "100–300 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Domkirken",
@@ -1871,12 +1380,12 @@
         "jul",
         "familie"
       ],
-      "kilde_navn": "Kvadraturen – Julebyen",
-      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/",
+      "kilde_navn": "Kvadraturforeningen – Julebyen",
+      "kilde_url": "https://kvadraturen.no/julebyen-kristiansand/se-hva-som-skjer-i-julebyen-kristiansand/se-aarets-lysshow-paa-domkirken/",
       "pris": null,
-      "sist_sjekket": "2026-12-16",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
-      "status": "må_sjekkes",
+      "status": "bekreftet",
       "sted": "Domkirken, fasaden mot Torvet",
       "tider": [
         {
@@ -2003,7 +1512,7 @@
       "kilde_navn": "Haubitz Hall (Checkin)",
       "kilde_url": "https://event.checkin.no/230665",
       "pris": "380 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Haubitz Hall",
@@ -2028,7 +1537,7 @@
       "kilde_navn": "Kultur i kveld",
       "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/juleblues-2026-blue-masters-all-star-band/seKEH8",
       "pris": "100–425 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "må_sjekkes",
       "sted": "Teateret",
@@ -2078,7 +1587,7 @@
       "kilde_navn": "Vaktbua (Tikkio)",
       "kilde_url": "https://tikkio.com/events/67522-sabor-latino-latin-party-in-chilean-style-2-juledag-vaktbua-klubb",
       "pris": "100 kr forhåndssalg, 120 kr i døra",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Vaktbua",
@@ -2103,7 +1612,7 @@
       "kilde_navn": "Kultur i kveld",
       "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/the-golden-night/Ke2jA5",
       "pris": "299–4 000 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "må_sjekkes",
       "sted": "Teateret",
@@ -2151,7 +1660,7 @@
       "kilde_navn": "KRS Live",
       "kilde_url": "https://www.krslive.no/arrangement/rosa-room-2026",
       "pris": "324–474 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "KRS Live",
@@ -2215,7 +1724,7 @@
       "kilde_navn": "Skjer i kirken",
       "kilde_url": "https://skjerikirken.no/arrangement/juletrefest-4dedc8abd42d",
       "pris": null,
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Grim kirke",
@@ -2240,7 +1749,7 @@
       "kilde_navn": "Checkin (billettside)",
       "kilde_url": "https://event.checkin.no/215513",
       "pris": "450 kr",
-      "sist_sjekket": "2026-12-01",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Haubitz Hall",
@@ -2290,7 +1799,7 @@
       "kilde_navn": "Vaktbua (Tikkio)",
       "kilde_url": "https://tikkio.com/events/67994-trond-mando-fra-mandal-vaktbua",
       "pris": "250 kr (student 200 kr) + avgift; 30 kr dyrere i døra",
-      "sist_sjekket": "2026-12-15",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Vaktbua",
@@ -2563,7 +2072,7 @@
       "kilde_navn": "Skjer i kirken",
       "kilde_url": "https://skjerikirken.no/arrangement/romjulskonsert-7c45617dbf78",
       "pris": null,
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Søm kirke",
@@ -2589,7 +2098,7 @@
       "kilde_navn": "Skjer i kirken",
       "kilde_url": "https://skjerikirken.no/arrangement/menighetens-juletrefest-4dc9d11b3593",
       "pris": null,
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Søm kirke",
@@ -2687,7 +2196,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/45962-nyttarskonserten-2027/",
       "pris": "200–600 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Konsertsalen",
@@ -2712,7 +2221,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/45962-nyttarskonserten-2027/",
       "pris": "200–600 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Konsertsalen",
@@ -2810,7 +2319,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/45963-barnas-nyttarskonsert-2027/",
       "pris": "160 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Konsertsalen",
@@ -2835,7 +2344,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/51797-seldas-lab-verdens-beste-fysikkshow/",
       "pris": "100 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Teater- og operasalen",
@@ -2870,6 +2379,30 @@
         }
       ],
       "tittel": "Standupshow med Karsten Blomvik"
+    },
+    {
+      "aldersgruppe": null,
+      "beskrivelse": "Handelshøyskolen ved UiA inviterer til gratis frokost, innlegg og samtale om natur og næringsliv. Påmelding kreves.",
+      "dato": "2027-01-13",
+      "gratis": true,
+      "id": "uia-frokostseminar-naturen-i-styrerommet-2027-01-13",
+      "kategorier": [
+        "foredrag"
+      ],
+      "kilde_navn": "Handelshøyskolen ved UiA",
+      "kilde_url": "https://www.uia.no/om-uia/fakultet/handelshoyskolen/arrangementer/kurs-konferanse-seminar/frokostseminar-2027-januar.html",
+      "pris": "Gratis",
+      "sist_sjekket": "2026-12-19",
+      "slutt_dato": null,
+      "status": "bekreftet",
+      "sted": "Kunnskapsparken · Kantina",
+      "tider": [
+        {
+          "billett": "gratis",
+          "kl": "08:00"
+        }
+      ],
+      "tittel": "Frokostseminar: Naturen i styrerommet"
     },
     {
       "aldersgruppe": "baby",
@@ -2933,7 +2466,7 @@
       "kilde_navn": "Kultur i kveld",
       "kilde_url": "https://kulturikveld.no/arrangementer/kristiansand/speed-date-23/M7SEen",
       "pris": "330 kr",
-      "sist_sjekket": "2026-12-17",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "må_sjekkes",
       "sted": "Teateret",
@@ -2982,7 +2515,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/45972-tsjaikovskijs-fjerde-en-kamp-mot-skjebnen/",
       "pris": "160–465 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Konsertsalen",
@@ -3006,7 +2539,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/49737-leprous-melodies-of-atonement-tour/",
       "pris": "225–585 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Teater- og operasalen",
@@ -3080,7 +2613,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/51787-pa-tur-baldrian-og-musa-dukketeater/",
       "pris": "50 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Dansesalen",
@@ -3133,7 +2666,7 @@
       "kilde_navn": "Kilden",
       "kilde_url": "https://kilden.com/en/program/46917-dyrene-i-hakkebakkeskogen/",
       "pris": "335–495 kr",
-      "sist_sjekket": "2026-12-18",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kilden · Konsertsalen",
@@ -3165,7 +2698,7 @@
       "kilde_navn": "Ticketmaster",
       "kilde_url": "https://www.ticketmaster.no/event/dirty-old-town-pres-slomosa-billetter/944062146",
       "pris": "450 kr",
-      "sist_sjekket": "2026-12-17",
+      "sist_sjekket": "2026-12-19",
       "slutt_dato": null,
       "status": "bekreftet",
       "sted": "Kick Scene",
@@ -3181,52 +2714,115 @@
   "kilder": [
     {
       "antall": 4,
-      "merknad": "Lest i dag med innebygd nettleser. Ingen nye spesielle arrangementer; øvrige oppføringer er faste tilbud.",
+      "merknad": "Lest med innebygd nettleser. Samme fire spesielle arrangementer som i går; resten er faste tilbud.",
       "navn": "Skjer i kirken",
       "status": "ok",
       "url": "https://skjerikirken.no/arrangementer/alle?cat=2_11"
     },
     {
-      "antall": 15,
-      "merknad": "Hele perioden dekket (lagret kopi fra 17.12). Billettstatus oppdatert.",
+      "antall": 14,
+      "merknad": "Hele perioden dekket (lagret kopi fra 18.12). Billettstatus oppdatert for Kakemann – Dukkemann og Ylvis & Calle.",
       "navn": "Kilden program",
       "status": "ok",
       "url": "https://kilden.com/en/program/"
     },
     {
-      "antall": 2,
-      "merknad": "Ingen nye arrangementer i perioden.",
+      "antall": 1,
+      "merknad": "Bare Rosa Room 26.12 i perioden.",
       "navn": "KRS Live",
       "status": "ok",
       "url": "https://www.krslive.no/"
     },
     {
-      "antall": 14,
-      "merknad": "To sider lest; én ny språkkafé 16.1.",
+      "antall": 6,
+      "merknad": "Arrangementslisten var tom ved lesing; tidligere funn er beholdt.",
+      "navn": "Kunstsilo",
+      "status": "delvis",
+      "url": "https://www.kunstsilo.no/en/kunstsilo-live"
+    },
+    {
+      "antall": 13,
+      "merknad": "Ikke lest i dag (søk ga ingen treff); gårsdagens oppføringer er beholdt.",
       "navn": "Kristiansand folkebibliotek (krsbib.no)",
+      "status": "feilet",
+      "url": "https://krsbib.no/"
+    },
+    {
+      "antall": 1,
+      "merknad": "Bare juletreutstillingen (til 20.12) i perioden.",
+      "navn": "Vest-Agder-museet",
       "status": "ok",
-      "url": "https://krsbib.no/arrangementer"
+      "url": "https://www.vestagdermuseet.no/"
+    },
+    {
+      "antall": 2,
+      "merknad": "Ingen nye daterte arrangementer.",
+      "navn": "Dyreparken",
+      "status": "ok",
+      "url": "https://www.dyreparken.no/"
+    },
+    {
+      "antall": 1,
+      "merknad": "Nytt: frokostseminar på Handelshøyskolen 13.1. Naturmuseet har ingen kommende arrangementer.",
+      "navn": "UiA, Lørdagsuniversitetet og naturmuseet",
+      "status": "ok",
+      "url": "https://www.uia.no/forskning/uia-viten/arrangementer/"
     },
     {
       "antall": 0,
       "merknad": "Januarprogram ikke publisert.",
-      "navn": "Cinemateket (krscinematek.no og Tikkio)",
+      "navn": "Cinemateket (krscinematek.no)",
       "status": "ok",
       "url": "https://www.krscinematek.no/program/"
     },
     {
-      "antall": 15,
-      "merknad": "Bare første side kunne leses (17.–26.12).",
+      "antall": 0,
+      "merknad": "Nettstedet tillater ikke automatisk lesing.",
+      "navn": "Samsen kulturhus",
+      "status": "feilet",
+      "url": "https://www.samsen.com/"
+    },
+    {
+      "antall": 10,
+      "merknad": "Side 1 og 2 lest (hele perioden). Ingen nye arrangementer.",
       "navn": "Kultur i kveld",
-      "status": "delvis",
+      "status": "ok",
       "url": "https://kulturikveld.no/arrangementer/kristiansand"
     },
     {
-      "antall": 29,
-      "merknad": "Kalenderen lastes dynamisk og kunne ikke leses; Julebyen-siden har ikke program etter 13.12. Tidligere funn er beholdt.",
+      "antall": 26,
+      "merknad": "Kalenderen lastes dynamisk og kunne ikke leses; lysshow-siden bekreftet Lille Hjelper 19.–23.12.",
       "navn": "Kvadraturen – kalender og Julebyen",
       "status": "delvis",
-      "url": "https://kvadraturen.no/kalender-hva-skjer-i-kristiansand/"
+      "url": "https://kvadraturen.no/julebyen-kristiansand/"
+    },
+    {
+      "antall": 0,
+      "merknad": "Kalenderen ligger i en innebygd modul som ikke kunne leses.",
+      "navn": "Kunstkalenderen",
+      "status": "feilet",
+      "url": "https://kunstkalender.no"
+    },
+    {
+      "antall": 0,
+      "merknad": "Ingenting utover Kilden.",
+      "navn": "Barnas Norge",
+      "status": "ok",
+      "url": "https://www.barnasnorge.no/kommuner/kristiansand"
+    },
+    {
+      "antall": 0,
+      "merknad": "Ingenting nytt utover det som er inne.",
+      "navn": "Norske kalendere",
+      "status": "ok",
+      "url": "https://norskekalendere.no/hva-skjer/kristiansand/"
+    },
+    {
+      "antall": 0,
+      "merknad": "Ingen nye. Carla Nisha 26.12 på Kick er fortsatt utelatt fordi stedet er uklart.",
+      "navn": "Songkick Kristiansand",
+      "status": "ok",
+      "url": "https://songkick.com/metro-areas/31421-norway-kristiansand"
     },
     {
       "antall": 0,
@@ -3237,17 +2833,10 @@
     },
     {
       "antall": 0,
-      "merknad": "Lagret kopi fra 13.12. Carla Nisha 26.12 på Kick er utelatt fordi det er uklart om det er en del av Paris Latino samme kveld.",
-      "navn": "Songkick Kristiansand",
-      "status": "ok",
-      "url": "https://songkick.com/metro-areas/31421-norway-kristiansand"
-    },
-    {
-      "antall": 0,
-      "merknad": "Ingenting utover Kilden.",
-      "navn": "Barnas Norge",
-      "status": "ok",
-      "url": "https://www.barnasnorge.no/kommuner/kristiansand"
+      "merknad": "Siden kunne ikke hentes.",
+      "navn": "Eventim",
+      "status": "feilet",
+      "url": "https://www.eventim.no/city/kristiansand-og-soerlandet-1911/"
     },
     {
       "antall": 1,
@@ -3259,59 +2848,52 @@
     {
       "antall": 0,
       "merknad": "Ingen daterte arrangementer funnet i søk.",
-      "navn": "Smeigedag Sauna",
+      "navn": "Smeigedag Sauna og badstuesøk",
       "status": "ok",
       "url": "https://www.smeigedagsauna.no/"
     },
     {
       "antall": 0,
-      "merknad": "Ingen åpne arrangementer før 3.2.2027.",
-      "navn": "UiA, Lørdagsuniversitetet og naturmuseet",
+      "merknad": "Neste kurs er 9.2.2027, utenfor perioden.",
+      "navn": "Vinmonopolets kurs i Kristiansand",
       "status": "ok",
-      "url": "https://www.uia.no/forskning/uia-viten/arrangementer/"
-    },
-    {
-      "antall": 1,
-      "merknad": "Høstheftet har ingen nye arrangementer i perioden; vårprogram ikke funnet.",
-      "navn": "Aktiv senior (Kristiansand kommune)",
-      "status": "ok",
-      "url": "https://www.kristiansand.kommune.no/contentassets/e50a2abebdf1412589adf0055f5dc0ad/kristiansand-kommune---aktiv-senior-host2026-programhefte_endelig.pdf"
-    },
-    {
-      "antall": 6,
-      "merknad": "Arrangementslisten var tom ved lesing; tidligere funn er beholdt.",
-      "navn": "Kunstsilo",
-      "status": "delvis",
-      "url": "https://www.kunstsilo.no/en/kunstsilo-live"
+      "url": "https://vinmonopolet.pameldingssystem.no/kristiansand"
     },
     {
       "antall": 0,
-      "merknad": "Søk viste bare tidligere turneringer; precon-arrangementet på topdeck.gg mangler dato.",
+      "merknad": "Precon-arrangementet på topdeck.gg viser fortsatt ingen dato; ingen turneringer med dato i perioden.",
       "navn": "Gamezone Arena (unityleague.gg, topdeck.gg)",
       "status": "delvis",
       "url": "https://topdeck.gg/event/gamezone-edh-precon-2"
     },
     {
       "antall": 0,
-      "merknad": "Søkt på Teaterets juleforestillinger, Julebyen, Julebadet, aufguss, Vaktbua, mat og drikke, kirkekonserter og januar generelt. Ingen arrangørsider funnet for de ubekreftede.",
+      "merknad": "Bare faste ukentlige seniorturer funnet; ingen enkeltturer med dato i perioden.",
+      "navn": "DNT Sør",
+      "status": "ok",
+      "url": "https://www.dnt.no/contentassets/548bbfb986cc457b9b237fc973f8f2f0/tur-2026.pdf"
+    },
+    {
+      "antall": 5,
+      "merknad": "Søkt på Teaterets juleforestillinger, Gvino, Julebadet, La Recette, Telfords, Kunstgavekortet og ungdom/spill. 5 bekreftet (Lille Hjelper).",
       "navn": "Åpne søk og bekreftelser (2b)",
       "status": "delvis",
       "url": "https://www.google.com/"
     },
     {
       "antall": 0,
-      "merknad": "Ikke lest i dag på grunn av omfanget, bl.a. Kafé Krank, Laboratoriet, Spiregården, Samsen, DNT Sør, IK Start, Eventim, Ticketmaster, Billetto og Hoopla. Tidligere funn er beholdt.",
+      "merknad": "Ikke lest i dag på grunn av omfanget, bl.a. Kafé Krank, Laboratoriet, Spiregården, Røde Kors, Friskus, Aquarama og Vitensenteret.",
       "navn": "Øvrige kilder fra oppgavelisten",
       "status": "delvis",
-      "url": "https://kvadraturen.no/kultur-opplevelser/"
+      "url": "https://www.google.com/"
     }
   ],
-  "oppdatert": "2026-12-18T07:45:00+01:00",
+  "oppdatert": "2026-12-19T07:10:00+01:00",
   "periode_dager": 30,
   "rapport": {
     "avlyste": 0,
-    "endrede": 1,
+    "endrede": 7,
     "nye": 1,
-    "sammendrag": "Rolig dag: 1 ny språkkafé og oppdatert billettstatus for Dyrene i Hakkebakkeskogen; 14 passerte arrangementer er fjernet. I punkt 2b ble 0 bekreftet; 53 må fortsatt sjekkes."
+    "sammendrag": "1 nytt arrangement (frokostseminar på UiA 13.1.), oppdatert billettstatus i Kilden og 20 passerte arrangementer fjernet. I punkt 2b ble 5 bekreftet; 39 må fortsatt sjekkes."
   }
 }
